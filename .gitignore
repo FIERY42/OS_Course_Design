@@ -1,0 +1,15 @@
+# 编译产生的中间文件
+*.o
+
+# 编译产生的可执行文件
+basic/cpu_scheduling/test_scheduler
+basic/memory/test_memory
+basic/sync/test_sync
+basic/file_system/test_fs
+
+# VS Code 配置（可选保留，通常不上传本地环境配置）
+.vscode/
+
+# Python 缓存
+__pycache__/
+*.pyc
